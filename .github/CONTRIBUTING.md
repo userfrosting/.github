@@ -85,7 +85,7 @@ Issues are used as a todo list. Each issue represent something that needs to be 
 
 Issues are tagged to represent the feature or category it refers to. We also have some special labels to help organize issues. These includes:
 
- - `Good Girst Issue`: If this is your first time contributing to UserFrosting, look for the `good first issue` tag. It's associated with easier issues anyone can tackle.
+ - `Good First Issue`: If this is your first time contributing to UserFrosting, look for the `good first issue` tag. It's associated with easier issues anyone can tackle.
 
  - `Help Wanted`: Theses issues have not yet been assigned to anybody. Look for theses when you want to start working on a new issue.
 
